@@ -1,0 +1,10 @@
+1. To include "go.mod" file run the command:(here go_learning is just folder name it can be changed by choice)
+> go mod init go_learning 
+
+2. If you want to include gorilla mux into the project, you need to import that files externally like this:
+> go get -u github.com/gorilla/mux
+
+3. If you want to run go, first build your main.go file and then run like this:
+> go build
+> go run main.go
+
