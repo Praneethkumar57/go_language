@@ -1,0 +1,17 @@
+1. pushing your desktop folders into GitHub repo:
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/username/reponame.git
+git push -u origin main
+
+2. If you want to push folder into already existing repo
+
+git status
+git add folder_name
+git commit -m "some message"
+git push
+
+3. 
