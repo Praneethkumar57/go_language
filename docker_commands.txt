@@ -3,19 +3,26 @@
 
     It'll generates an ID and creates docker container with postgres
 
-2. To see the contenets in the container:
+2. To see the contents in the container:
     > docker ps
 
-3. Creating Database in postgres using docker:
+3. Creating Database in postgres using docker(container name: pg-container, username: postgres, db name: gopgtest):
     > docker exec -ti pg-container createdb -U postgres gopgtest 
     
     where pg-container is container name ans gopgtest is db name
 
-4. Command to start postgres:
+4. Command to enter into psql (username: postgres):
     > docker exec -ti pg-container psql -U postgres
 
-5. After starting postgres now connect to your gopgtest db with this command:
+5. After entered into postgres(user) now connect to your gopgtest db with this command:
+    Since user(here postgres) may have multiple databases now we can access any of his database here it is gopgtest
       > \c gopgtest
 
 6. After creating db and running with postgres now quit postgres using this command:
       > \q
+
+7. After creating tables in your gopgtest database we can use this command to see what inside the table:
+      > docker exec -ti pg-container psql -U postgres
+      > \c gopgtest
+      > \dt
+  
